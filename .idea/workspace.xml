@@ -1,7 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="733665f8-8eb6-44b2-957b-eb35b41f8466" name="Changes" comment="" />
+    <list default="true" id="40a88776-ed29-4d41-92a1-f0db621f6513" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -14,7 +16,7 @@
   "customColor": "",
   "associatedIndex": 8
 }]]></component>
-  <component name="ProjectId" id="36yqfmGlDMqSEOFoe82Ydtx4K5r" />
+  <component name="ProjectId" id="373UJIEw0pbqv1fNzxLqBNYv3Om" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
@@ -28,6 +30,8 @@
     "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
     "git-widget-placeholder": "main",
     "junie.onboarding.icon.badge.shown": "true",
+    "last_opened_file_path": "/Users/kiraxd/Desktop/code/simple-projects",
+    "settings.editor.selected.configurable": "project.propVCSSupport.DirectoryMappings",
     "to.speed.mode.migration.done": "true",
     "vue.rearranger.settings.migration": "true"
   }
@@ -42,12 +46,12 @@
   </component>
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
-      <changelist id="733665f8-8eb6-44b2-957b-eb35b41f8466" name="Changes" comment="" />
-      <created>1765989264886</created>
+      <changelist id="40a88776-ed29-4d41-92a1-f0db621f6513" name="Changes" comment="" />
+      <created>1766131174720</created>
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
-      <updated>1765989264886</updated>
-      <workItem from="1765989266126" duration="9000" />
+      <updated>1766131174720</updated>
+      <workItem from="1766131175853" duration="125000" />
     </task>
     <servers />
   </component>
